@@ -1,0 +1,6 @@
+{
+  "name": "Angelica Palms ALF",
+  "description": "Angelica Palms ALF is a Hispanic-owned, bilingual assisted living facility in Tampa, Florida welcoming English- and Spanish-speaking residents and families.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-palm-950: #0C2B17;
+  --color-palm-900: #113B20;
+  --color-palm-800: #174C29;
+  --color-palm-700: #225D36;
+  --color-palm-100: #EBF2ED;
+  --color-palm-50: #F4F7F5;
+
+  --color-gold-600: #BA8624;
+  --color-gold-500: #D9A33B;
+  --color-gold-400: #E4B75D;
+  --color-gold-100: #FAF3E3;
+
+  --color-ocean-700: #2A6B8C;
+  --color-ocean-600: #367FA4;
+  --color-ocean-500: #4B9DC6;
+  --color-ocean-100: #ECF5FA;
+
+  --color-ivory-50: #FAF9F5;
+  --color-ivory-100: #F8F6F0;
+  --color-ivory-200: #F1EDE2;
+  --color-ivory-300: #E5DFCE;
+
+  --color-ink-900: #1B261F;
+  --color-ink-700: #39463E;
+  --color-ink-500: #5B6860;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink-900);
+    background-color: var(--color-ivory-50);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+    letter-spacing: -0.015em;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--color-ocean-600);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:text-[15px] font-medium text-white bg-[#174C29] hover:bg-[#113B20] rounded-xl shadow-[0_8px_20px_-10px_rgba(23,76,41,0.55)] hover:shadow-[0_10px_24px_-10px_rgba(23,76,41,0.65)] whitespace-nowrap transition-all duration-200 cursor-pointer;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:text-[15px] font-semibold text-[#143B21] bg-[#D9A33B] hover:bg-[#C7922D] rounded-xl shadow-[0_6px_16px_-10px_rgba(186,134,36,0.55)] whitespace-nowrap transition-all duration-200 cursor-pointer;
+  }
+
+  .btn-surface {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:text-[15px] font-medium text-[#174C29] bg-white hover:bg-[#F8F6F0] border border-[#174C29]/16 shadow-[0_2px_8px_-4px_rgba(23,76,41,0.12)] rounded-xl whitespace-nowrap transition-all duration-200 cursor-pointer;
+  }
+
+  .btn-ocean {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-sm sm:text-[15px] font-medium text-white bg-[#367FA4] hover:bg-[#2A6B8C] rounded-xl shadow-[0_6px_16px_-10px_rgba(54,127,164,0.5)] whitespace-nowrap transition-all duration-200 cursor-pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
